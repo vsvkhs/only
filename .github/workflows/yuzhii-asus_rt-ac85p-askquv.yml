@@ -73,7 +73,6 @@ jobs:
     - name: load defconfig
       run: |
         cd openwrt
-        cp defconfig/mt7981-ax3000.config .config
 
     - name: Load custom configuration
       run: |
