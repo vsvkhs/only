@@ -23,7 +23,7 @@ env:
   CONFIG_FILE: yuzhii-s20-akquv.config
   DIY_P1_SH: diy-part1.sh
   DIY_P2_SH: diy-part2.sh
-  UPLOAD_BIN_DIR: true
+  UPLOAD_BIN_DIR: false
   UPLOAD_FIRMWARE: true
   UPLOAD_RELEASE: false
   TZ: Asia/Shanghai
@@ -69,11 +69,6 @@ jobs:
 
     - name: Install feeds
       run: cd openwrt && ./scripts/feeds install -a
-
-    - name: load defconfig
-      run: |
-        cd openwrt
-        cp defconfig/mt7986-ax6000.config .config
 
     - name: Load custom configuration
       run: |
